@@ -14,11 +14,11 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Jimin Seo # the main title
+title: "Jimin Seo" # the main title
 
-tagline: 한 걸음씩 성장하는 개발자 # it will display as the subtitle
+tagline: "한 걸음씩 성장하는 개발자" # it will display as the subtitle
 
-description: 개인 기술 블로그입니다. # used by seo meta and the atom feed
+description: "개발 공부와 프로젝트 경험을 기록하는 개인 블로그입니다." # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
 
 # Fill in the protocol & hostname for your site.
